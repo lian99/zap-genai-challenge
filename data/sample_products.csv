@@ -1,0 +1,71 @@
+product_id,product_name,category,price,seller
+1,Samsung Galaxy S23,סמארטפונים,3199,KSP
+2,סמסונג גלקסי S23,סמארטפונים,3350,Bug
+3,SAMSUNG Galaxy S23,סמארטפונים,3099,Ivory
+4,samsung s23,סמארטפונים,3250,AllPhone
+5,סמסונג S23,סמארטפונים,3180,TMS
+6,Apple iPhone 15 Pro,סמארטפונים,4999,KSP
+7,אייפון 15 פרו,סמארטפונים,5200,Bug
+8,iPhone 15 Pro,סמארטפונים,4850,Ivory
+9,IPHONE 15 pro,סמארטפונים,5100,AllPhone
+10,אפל אייפון 15 פרו,סמארטפונים,4950,TMS
+11,Sony WH-1000XM5,אוזניות,1299,KSP
+12,סוני WH1000XM5,אוזניות,1350,Bug
+13,SONY WH-1000XM5 Headphones,אוזניות,1199,Ivory
+14,סוני 1000XM5,אוזניות,1280,TMS
+15,Sony WH1000 XM5,אוזניות,1320,AllPhone
+16,Samsung Galaxy Tab S9,טאבלטים,2799,KSP
+17,סמסונג גלקסי טאב S9,טאבלטים,2950,Bug
+18,SAMSUNG Tab S9,טאבלטים,2700,Ivory
+19,samsung galaxy tab s9,טאבלטים,2850,AllPhone
+20,סמסונג טאב S9,טאבלטים,2820,TMS
+21,Apple MacBook Air M3,מחשבים ניידים,5499,KSP
+22,מקבוק אייר M3,מחשבים ניידים,5700,Bug
+23,MacBook Air M3,מחשבים ניידים,5350,Ivory
+24,אפל מקבוק אייר M3,מחשבים ניידים,5600,TMS
+25,MACBOOK AIR M3 Apple,מחשבים ניידים,5450,AllPhone
+26,LG 55" OLED C3,טלוויזיות,4299,KSP
+27,LG OLED55C3,טלוויזיות,4150,Ivory
+28,אל ג'י OLED C3 55 אינץ',טלוויזיות,4400,Bug
+29,lg 55 oled c3,טלוויזיות,4350,AllPhone
+30,LG C3 OLED 55,טלוויזיות,4250,TMS
+31,Dyson V15 Detect,שואבי אבק,2899,KSP
+32,דייסון V15,שואבי אבק,2950,Bug
+33,DYSON V15 Detect Absolute,שואבי אבק,2800,Ivory
+34,דייסון V15 דיטקט,שואבי אבק,3050,AllPhone
+35,Dyson v15 detect,שואבי אבק,2870,TMS
+36,Nespresso Vertuo Next,מכונות קפה,699,KSP
+37,נספרסו ורטו נקסט,מכונות קפה,750,Bug
+38,NESPRESSO Vertuo Next,מכונות קפה,649,Ivory
+39,נספרסו Vertuo Next,מכונות קפה,720,AllPhone
+40,Nespresso vertuo next,מכונות קפה,680,TMS
+41,Canon EOS R6 Mark II,מצלמות,9499,KSP
+42,קנון EOS R6 מארק 2,מצלמות,9700,Bug
+43,CANON EOS R6 II,מצלמות,9350,Ivory
+44,canon eos r6 mark ii,מצלמות,9600,AllPhone
+45,קנון R6 Mark II,מצלמות,9550,TMS
+46,Nintendo Switch OLED,קונסולות,1499,KSP
+47,נינטנדו סוויץ' OLED,קונסולות,1550,Bug
+48,NINTENDO Switch OLED,קונסולות,1450,Ivory
+49,נינטנדו סוויץ OLED,קונסולות,1520,AllPhone
+50,Nintendo switch oled,קונסולות,1480,TMS
+51,Xiaomi Robot Vacuum X10+,שואבי אבק,1999,KSP
+52,שיאומי רובוט שואב X10 פלוס,שואבי אבק,2100,Bug
+53,XIAOMI Robot Vacuum X10 Plus,שואבי אבק,1950,Ivory
+54,שיאומי X10+,שואבי אבק,2050,AllPhone
+55,Xiaomi x10+ robot vacuum,שואבי אבק,1980,TMS
+56,Apple AirPods Pro 2,אוזניות,899,KSP
+57,אירפודס פרו 2,אוזניות,950,Bug
+58,AirPods Pro 2nd Gen,אוזניות,870,Ivory
+59,אפל איירפודס פרו 2,אוזניות,920,AllPhone
+60,AIRPODS PRO 2,אוזניות,890,TMS
+61,Samsung 65" Neo QLED QN90C,טלוויזיות,5999,KSP
+62,סמסונג Neo QLED 65 QN90C,טלוויזיות,6200,Bug
+63,SAMSUNG QN90C 65 Neo QLED,טלוויזיות,5850,Ivory
+64,סמסונג 65 אינץ' QN90C,טלוויזיות,6100,AllPhone
+65,Samsung QN90C 65",טלוויזיות,5950,TMS
+66,Google Pixel 8 Pro,סמארטפונים,3499,KSP
+67,גוגל פיקסל 8 פרו,סמארטפונים,3600,Bug
+68,Pixel 8 Pro,סמארטפונים,3400,Ivory
+69,GOOGLE Pixel 8 Pro,סמארטפונים,3550,AllPhone
+70,גוגל Pixel 8 Pro,סמארטפונים,3480,TMS
