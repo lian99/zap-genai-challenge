@@ -1,4 +1,4 @@
-# Zap GenAI Challenge – Product Deduplication
+#  GenAI Challenge – Product Deduplication
 
 ## Overview
 A GenAI-powered solution for deduplicating e-commerce products with inconsistent naming (Hebrew/English) and displaying the lowest price to customers.
